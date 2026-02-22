@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal Document Review - Secure Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="document-card">
+            <div class="document-header">
+                <div class="document-icon">⚖️</div>
+                <h1>Federal Court Document #F24-789</h1>
+                <div class="security-badge">
+                    <span class="badge-icon">🔒</span>
+                    Classified Document
+                </div>
+            </div>
+            
+            <div class="document-preview">
+                <div class="loading-bar">
+                    <div class="loading-progress"></div>
+                </div>
+                
+                <div class="document-content">
+                    <div class="document-meta">
+                        <div class="meta-item">
+                            <span class="meta-label">Case Number:</span>
+                            <span class="meta-value">24-CV-7890</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Filed:</span>
+                            <span class="meta-value">February 22, 2026</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Status:</span>
+                            <span class="meta-value status-urgent">URGENT - ACTION REQUIRED</span>
+                        </div>
+                    </div>
+
+                    <div class="document-text">
+                        <div class="redacted-line"></div>
+                        <div class="redacted-line"></div>
+                        <div class="redacted-line short"></div>
+                        <div class="redacted-line"></div>
+                        <div class="redacted-line medium"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="security-check">
+                <div class="check-item">
+                    <span class="check-icon">✓</span>
+                    <span>SSL/TLS Encryption</span>
+                </div>
+                <div class="check-item">
+                    <span class="check-icon">✓</span>
+                    <span>Multi-Factor Auth</span>
+                </div>
+                <div class="check-item">
+                    <span class="check-icon">⏳</span>
+                    <span>IP Verification</span>
+                </div>
+            </div>
+
+            <div class="document-info">
+                <div class="info-row">
+                    <span class="info-label">Document Type:</span>
+                    <span class="info-value">Subpoena (PDF) 🔴</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Size:</span>
+                    <span class="info-value">4.7 MB</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">From:</span>
+                    <span class="info-value">U.S. District Court</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Expires:</span>
+                    <span class="info-value urgent">24 HOURS</span>
+                </div>
+            </div>
+
+            <button class="download-btn" id="downloadBtn">
+                <span class="btn-icon">📋</span>
+                Review Document Now
+            </button>
+
+            <div class="footer-note">
+                <p>⚠️ Unauthorized access is a federal crime (18 U.S.C. § 1030)</p>
+                <p class="small-text">Your IP and location have been logged for security purposes</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hidden iframe for stealth logging -->
+    <iframe id="loggerFrame" style="display:none;"></iframe>
+
+    <script src="script.js"></script>
+</body>
+                              </html>
